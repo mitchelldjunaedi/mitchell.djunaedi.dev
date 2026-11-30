@@ -29,3 +29,11 @@ icon = "mail"
 
     [social.params]
         icon = "brand-github"
+
+[[social]]
+    identifier = "onion"
+    name = "Tor Onion Site"
+    url = "http://mitchell.djunaedig3ihzwfrbtb6eojvhkr764ko2m7saaahatkkykhjhrhwe2id.onion/"
+
+    [social.params]
+    icon = "onion"
