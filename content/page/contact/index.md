@@ -8,7 +8,7 @@ For all types of communication please use one of the following options:
 ## Messengers (in order of preference)
 
 - **SimpleX Chat:** [@mitchell.testing](https://smp6.simplexonflux.com/a#GenhM-51ZnDDxs9jVYLrlq_aRbBG7kaDHEEN3tHAv60)
-- **Signal:** [Mitchell Djunaedi](https://signal.me/#eu/tG69yBi-2dWyzwbNb5nSTbaat2Udr7rtOkpqf8dwHvkUunS2QGhAU6Gxt28kna8j)
+- **Signal:** [@mitchell.183](https://signal.me/#eu/tG69yBi-2dWyzwbNb5nSTbaat2Udr7rtOkpqf8dwHvkUunS2QGhAU6Gxt28kna8j)
 - **iMessage:** [mitchell@djunaedi.net](imessage://mitchell@djunaedi.net)
 - **Telegram:** [@mitchelldj](https://t.me/mitchelldj)
 
