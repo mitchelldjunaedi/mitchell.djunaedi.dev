@@ -19,7 +19,10 @@ For all types of communication please use one of the following options:
 
 I strongly recommend using some sort of email encryption. To encrypt email to me please use either PGP or S/MIME from one of the following sources. For Protonmail users, all emails to [mitchell@djunaedi.net](mailto:mitchell@djunaedi.net) will automatically be encrypted.
 
-- **PGP via WKD:** `gpg --auto-key-locate wkd --locate-keys mitchell@djunaedi.net`
 - **PGP Direct Download:** [mitchell.asc](/pgp/mitchell.asc)
+- **PGP via WKD:** `gpg --auto-key-locate wkd --locate-keys mitchell@djunaedi.net`
+
 - **PGP Keyserver:** [keys.openpgp.org](https://keys.openpgp.org/vks/v1/by-fingerprint/8525599390C77074313AAAF747BB1421E68BDD60)
+- **PGP from Github:** [github.com](https://github.com/mitchelldjunaedi.gpg)
+- **PGP via ENS:** [ens.eth.limo](https://ens.eth.limo/mitchell.djunaedi.net/records) if your browser supports IPFS you can use [ens.eth](https://ens.eth/mitchell.djunaedi.net/records)
 - **S/MIME Direct Download:** [mitchell.crt](/smime/mitchell.crt)
