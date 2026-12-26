@@ -7,7 +7,7 @@ For all types of communication please use one of the following options:
 
 ## Messengers (in order of preference)
 
-- **SimpleX Chat:** [@mitchell.testing](https://smp6.simplexonflux.com/a#GenhM-51ZnDDxs9jVYLrlq_aRbBG7kaDHEEN3tHAv60)
+- **SimpleX Chat:** [@mitchell.simplex](https://smp6.simplexonflux.com/a#GenhM-51ZnDDxs9jVYLrlq_aRbBG7kaDHEEN3tHAv60)
 - **Signal:** [@mitchell.183](https://signal.me/#eu/tG69yBi-2dWyzwbNb5nSTbaat2Udr7rtOkpqf8dwHvkUunS2QGhAU6Gxt28kna8j)
 - **iMessage:** [mitchell@djunaedi.net](imessage://mitchell@djunaedi.net)
 - **Telegram:** [@mitchelldj](https://t.me/mitchelldj)
@@ -20,6 +20,7 @@ For all types of communication please use one of the following options:
 I strongly recommend using some sort of email encryption. To encrypt email to me please use either PGP or S/MIME from one of the following sources. For Protonmail users, all emails to [mitchell@djunaedi.net](mailto:mitchell@djunaedi.net) will automatically be encrypted.
 
 - **PGP Direct Download:** [mitchell.asc](/pgp/mitchell.asc)
+- **Post Quantum PGP Direct Download:** [mitchellpqc.asc](/pgp/mitchellpqc.asc) - Use only if your PGP client supports v6 ML-DSA and ML-KEM keys.
 - **PGP via WKD:** `gpg --auto-key-locate wkd --locate-keys mitchell@djunaedi.net`
 
 - **PGP Keyserver:** [keys.openpgp.org](https://keys.openpgp.org/vks/v1/by-fingerprint/8525599390C77074313AAAF747BB1421E68BDD60)
