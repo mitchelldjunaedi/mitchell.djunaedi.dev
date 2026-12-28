@@ -10,7 +10,7 @@ For all types of communication please use one of the following options:
 - **SimpleX Chat:** [@mitchell.simplex](https://smp6.simplexonflux.com/a#GenhM-51ZnDDxs9jVYLrlq_aRbBG7kaDHEEN3tHAv60)
 - **Signal:** [@mitchell.183](https://signal.me/#eu/tG69yBi-2dWyzwbNb5nSTbaat2Udr7rtOkpqf8dwHvkUunS2QGhAU6Gxt28kna8j)
 - **iMessage:** [mitchell@djunaedi.net](imessage://mitchell@djunaedi.net)
-- **Telegram:** [@mitchelldj](https://t.me/mitchelldj)
+- **Telegram:** [@mitchelldjunaedi](https://t.me/mitchelldj)
 
 ## Email
 [mitchell@djunaedi.net](mailto:mitchell@djunaedi.net)
